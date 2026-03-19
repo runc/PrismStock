@@ -1,0 +1,21 @@
+[project]
+name = "prismstock-api"
+version = "0.1.0"
+description = "PrismStock Backend API"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "akshare>=1.15.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "pydantic>=2.9.0",
+    "python-dotenv>=1.0.0",
+]
+
+[tool.uv]
+dev-dependencies = []
+
+[tool.uv.pip]
+no-cache = true
